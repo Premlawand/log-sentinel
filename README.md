@@ -1,7 +1,7 @@
 # log-sentinel
 
 ![tests](https://github.com/Premlawand/log-sentinel/actions/workflows/tests.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![deps](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -22,7 +22,7 @@ Maps to MITRE ATT&CK **T1110 Brute Force** (T1110.001 Password Guessing) and **T
 
 ## Install
 
-No third-party dependencies, Python 3.9+.
+No third-party dependencies, Python 3.10+.
 
 ```bash
 git clone https://github.com/Premlawand/log-sentinel.git

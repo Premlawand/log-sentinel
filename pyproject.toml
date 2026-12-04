@@ -9,7 +9,7 @@ description = "Detect SSH brute force, user enumeration and suspicious logins in
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Prem Lawand" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["ssh", "brute-force", "soc", "log-analysis", "blue-team"]
 classifiers = [
   "Programming Language :: Python :: 3",
