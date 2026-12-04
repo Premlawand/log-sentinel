@@ -1,0 +1,38 @@
+Dec  3 08:55:00 bastion sshd[2001]: Accepted publickey for prem from 10.10.20.15 port 51022 ssh2
+Dec  3 09:20:00 bastion sshd[2002]: Invalid user admin from 198.51.100.23 port 39938
+Dec  3 09:29:00 bastion sshd[2003]: Invalid user test from 198.51.100.23 port 53632
+Dec  3 09:41:00 bastion sshd[2004]: Invalid user ubuntu from 198.51.100.23 port 45691
+Dec  3 09:51:00 bastion sshd[2005]: Invalid user oracle from 198.51.100.23 port 32952
+Dec  3 10:00:00 bastion sshd[2006]: Invalid user git from 198.51.100.23 port 30649
+Dec  3 10:12:00 bastion sshd[2007]: Invalid user postgres from 198.51.100.23 port 48002
+Dec  3 10:02:04 bastion sshd[2008]: Failed password for root from 203.0.113.77 port 37272 ssh2
+Dec  3 10:02:10 bastion sshd[2009]: Failed password for invalid user admin from 203.0.113.77 port 39066 ssh2
+Dec  3 10:02:13 bastion sshd[2010]: Failed password for root from 203.0.113.77 port 38576 ssh2
+Dec  3 10:02:16 bastion sshd[2011]: Failed password for root from 203.0.113.77 port 57162 ssh2
+Dec  3 10:02:20 bastion sshd[2012]: Failed password for invalid user admin from 203.0.113.77 port 36338 ssh2
+Dec  3 10:02:23 bastion sshd[2013]: Failed password for invalid user admin from 203.0.113.77 port 39490 ssh2
+Dec  3 10:02:27 bastion sshd[2014]: Failed password for root from 203.0.113.77 port 57682 ssh2
+Dec  3 10:02:33 bastion sshd[2015]: Failed password for invalid user admin from 203.0.113.77 port 52010 ssh2
+Dec  3 10:02:38 bastion sshd[2016]: Failed password for root from 203.0.113.77 port 35825 ssh2
+Dec  3 10:02:41 bastion sshd[2017]: Failed password for deploy from 203.0.113.77 port 39174 ssh2
+Dec  3 10:02:43 bastion sshd[2018]: Failed password for invalid user admin from 203.0.113.77 port 30236 ssh2
+Dec  3 10:02:47 bastion sshd[2019]: Failed password for invalid user admin from 203.0.113.77 port 57788 ssh2
+Dec  3 10:02:53 bastion sshd[2020]: Failed password for root from 203.0.113.77 port 43564 ssh2
+Dec  3 10:02:58 bastion sshd[2021]: Failed password for invalid user admin from 203.0.113.77 port 44124 ssh2
+Dec  3 10:03:03 bastion sshd[2022]: Failed password for root from 203.0.113.77 port 37642 ssh2
+Dec  3 10:03:07 bastion sshd[2023]: Failed password for invalid user admin from 203.0.113.77 port 56627 ssh2
+Dec  3 10:03:09 bastion sshd[2024]: Failed password for root from 203.0.113.77 port 31517 ssh2
+Dec  3 10:03:14 bastion sshd[2025]: Failed password for invalid user admin from 203.0.113.77 port 47002 ssh2
+Dec  3 10:03:54 bastion sshd[2026]: Accepted password for deploy from 203.0.113.77 port 55123 ssh2
+Dec  3 13:30:03 bastion sshd[2027]: Failed password for root from 192.0.2.140 port 51233 ssh2
+Dec  3 13:30:05 bastion sshd[2028]: Failed password for root from 192.0.2.140 port 52966 ssh2
+Dec  3 13:30:07 bastion sshd[2029]: Failed password for root from 192.0.2.140 port 34753 ssh2
+Dec  3 13:30:10 bastion sshd[2030]: Failed password for root from 192.0.2.140 port 36408 ssh2
+Dec  3 13:30:11 bastion sshd[2031]: Failed password for root from 192.0.2.140 port 43526 ssh2
+Dec  3 13:30:12 bastion sshd[2032]: Failed password for root from 192.0.2.140 port 50808 ssh2
+Dec  3 13:30:15 bastion sshd[2033]: Failed password for root from 192.0.2.140 port 44455 ssh2
+Dec  3 13:30:17 bastion sshd[2034]: Failed password for root from 192.0.2.140 port 36019 ssh2
+Dec  3 13:30:19 bastion sshd[2035]: Failed password for root from 192.0.2.140 port 44284 ssh2
+Dec  3 15:00:00 bastion sshd[2036]: Failed password for prem from 10.10.20.15 port 51100 ssh2
+Dec  3 15:00:08 bastion sshd[2037]: Accepted password for prem from 10.10.20.15 port 51101 ssh2
+Dec  3 16:05:00 bastion sshd[2038]: Accepted password for root from 10.10.20.31 port 51200 ssh2

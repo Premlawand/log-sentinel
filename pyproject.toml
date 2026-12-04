@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-sentinel"
+version = "0.1.0"
+description = "Detect SSH brute force, user enumeration and suspicious logins in Linux auth logs."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Prem Lawand" }]
+requires-python = ">=3.9"
+keywords = ["ssh", "brute-force", "soc", "log-analysis", "blue-team"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.scripts]
+log-sentinel = "log_sentinel.cli:main"
+
+[tool.setuptools]
+packages = ["log_sentinel"]
